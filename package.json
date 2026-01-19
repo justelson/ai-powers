@@ -1,0 +1,24 @@
+{
+  "name": "@justelson/ai-powers",
+  "version": "1.0.1",
+  "description": "AI Powers Integration System",
+  "main": "bin/ai-powers.js",
+  "bin": {
+    "ai-powers": "bin/ai-powers.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "init",
+    "template"
+  ],
+  "author": "Just Elson Development Labs",
+  "license": "ISC",
+  "files": [
+    "bin",
+    "template"
+  ]
+}
